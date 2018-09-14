@@ -1,6 +1,9 @@
 Welcome to the YuGiOh-Card-Collector wiki!
-IDE: 
-test 1
-test 2
-test 3
-test 4
+IDE: Sublime for web programming
+The website we will be building will be a card collector website for the card game Yu-Gi-Oh. The reason we are making a website instead of an Android app is because we want as many people as possible to use this site and not just limit it to an android app. 
+
+Features: Some feature we want for the base website is to have user login ins, a full display of series one of Yu-Gi-Oh cards, the Trunk will be a place where it holds all user cards. The decks section will be an area where the user can make decks with cards that they have and want. The desired cards section will hold the list of cards that the user wants to own in the future. We want the user to have access to all the cards in the game and be able to add them to their trunk, decks, and desired card list. 
+
+When the user goes to look at all cards he can see which he already owns.
+The user can type in card name to search for a card and not just have to scroll through all the cards.
+Be able to sort the cards based off of type of card, type of monster, Attribute type, stars.
