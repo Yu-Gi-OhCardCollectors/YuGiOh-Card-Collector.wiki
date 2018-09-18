@@ -1,5 +1,5 @@
 <p>
-study group:
+Card Collectors:
 <br>
 
 Miklo Delgato - Austin Cain - Feras Aljedaibi - Kyle Xiong
