@@ -76,3 +76,32 @@ The database paragraph
 </tr>
 </tbody>
 </table>
+
+<p>Example of database of users</p>
+<table>
+<thead>
+<tr>
+<th>Username</th>
+<th>Pass</th>
+<th>Email</th>
+<th>Cards in Trunk</th>
+<th>Cards in deck</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Testuser1</td>
+<td>testpass</td>
+<td>example<i></i>@email.com</td>
+<td>list of cards in trunk</td>
+<td>list of cards in deck</td>
+</tr>
+<tr>
+<td>Usertest2</td>
+<td>pass123</td>
+<td>another<i></i>@example.com</td>
+<td>list of cards in trunk</td>
+<td>list of cards in deck</td>
+</tr>
+</tbody>
+</table>
