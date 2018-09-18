@@ -1,9 +1,9 @@
 <p>
-"study group"
+study group:
 <br>
 "
-name1 - name2 - name3 - name4"
+Miklo Delgato - Austin Cain - Feras Aljedaibi - Kyle Xiong"
 <br>
-"
-Fresno State"
+
+Fresno State
 </p>
