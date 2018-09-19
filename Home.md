@@ -41,18 +41,21 @@ Trunk should have the ability to have the user pick their cards and get as detai
 <p> 
 <strong>2.1.1 The Client </strong>
 <br>
+
 The client is the user interactive interface. It is where the user will be able to view the cards that the user owns, make a deck of cards with the cards that the user owns, have the ability to select cards the user wishes to acquire, and view all other cards that have been released. (currently only with the original set of cards)
 </p>
 
 <p> 
 <strong>2.1.2 The Server</strong>
 <br>
+
 The components betweeen clients and the databaase are intermediary. The software will be responsible for processing all requests sent by the user... (can add more).
 </p>
 
 <p> 
 <strong>2.1.3 The Database</strong>
 <br>
+
 The database will store all information necessary, storing account information, card information, decks built by the user, and cards the user wants. The database will hold real-time information about the user's information, and (more as we learn about database).
 </p>
 
