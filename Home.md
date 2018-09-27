@@ -143,16 +143,16 @@ The project has one type of user. The project will be web-based and will be acce
 <blockquote>
 <ul>
 <li>
-<em>Description:</em> Description point.</li>
+<em>Description:</em> Given that a user has opened the website, tabs for registered users and all cards released will be displayed.</li>
 <li>
-<em>Rationale:</em> Rationale point.</li>
+<em>Rationale:</em> In order for the user to see a UI.</li>
 <li>
-<em>Dependency:</em>Dependency point</li>
+<em>Dependency:</em> None.</li>
 </ul>
 </blockquote>
 
 <p><em>ID:</em> UIR2<br>
-<strong>Login/Create:</strong></p>
+<strong>Login/Create/Recover Account:</strong></p>
 <blockquote>
 <blockquote>
 <ul>
@@ -179,13 +179,13 @@ The project has one type of user. The project will be web-based and will be acce
 <li>
 <em>Description:</em> A user should be able to find the website</li>
 <li>
-<em>Rationale:</em> In order for a user to access YuGioh card</li>
+<em>Rationale:</em> In order for a user to access Yu-Gi-Oh! card</li>
 <li>
 <em>Dependency:</em> None</li>
 </ul>
 </blockquote>
 
-<p><em>ID:</em> FR2<br><strong>User registration</strong></p>
+<p><em>ID:</em> FR2<br><strong>User Registration</strong></p>
 <blockquote>
 <blockquote>
 <ul>
@@ -206,7 +206,7 @@ The project has one type of user. The project will be web-based and will be acce
 <li>
 <em>Description:</em> A user should log-ing to the site to view their collection.</li>
 <li>
-<em>Rationale:</em> In order for a user to access YuGioh card</li>
+<em>Rationale:</em> In order for a user to access Yu-Gi-Oh! card</li>
 <li>
 <em>Dependency:</em> FR2</li>
 </ul>
@@ -218,7 +218,7 @@ The project has one type of user. The project will be web-based and will be acce
 <blockquote>
 <ul>
 <li>
-<em>Description:</em> A user requesting their password information for any reason.</li>
+<em>Description:</em> A user requesting their password information to recover their account.</li>
 <li>
 <em>Rationale:</em> In order for user to log-in to site</li>
 <li>
