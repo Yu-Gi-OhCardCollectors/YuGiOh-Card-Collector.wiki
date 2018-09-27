@@ -177,9 +177,11 @@ The project has one type of user. The project will be web-based and will be acce
 <blockquote>
 <ul>
 <li>
-<em>Description:</em> A user should be able to find the website</li>
+<em>Description:</em> 
+A user should be able to find the website</li>
 <li>
-<em>Rationale:</em> In order for a user to access Yu-Gi-Oh! card</li>
+<em>Rationale:</em> 
+In order for a user to access Yu-Gi-Oh! card</li>
 <li>
 <em>Dependency:</em> None</li>
 </ul>
@@ -190,9 +192,11 @@ The project has one type of user. The project will be web-based and will be acce
 <blockquote>
 <ul>
 <li>
-<em>Description:</em> Given that a user has gone to the website, then the user should be able to register through the client. The user must provide username, password, and email address.</li>
+<em>Description:</em> 
+Given that a user has gone to the website, then the user should be able to register through the client. The user must provide username, password, and email address.</li>
 <li>
-<em>Rationale:</em> In order for a user to register through the client.</li>
+<em>Rationale:</em> 
+In order for a user to register through the client.</li>
 <li>
 <em>Dependency:</em> FR1</li>
 </ul>
@@ -204,9 +208,11 @@ The project has one type of user. The project will be web-based and will be acce
 <blockquote>
 <ul>
 <li>
-<em>Description:</em> A user should log-ing to the site to view their collection.</li>
+<em>Description:</em> 
+A user should log-ing to the site to view their collection.</li>
 <li>
-<em>Rationale:</em> In order for a user to access Yu-Gi-Oh! card</li>
+<em>Rationale:</em> 
+In order for a user to access Yu-Gi-Oh! card</li>
 <li>
 <em>Dependency:</em> FR2</li>
 </ul>
@@ -218,9 +224,11 @@ The project has one type of user. The project will be web-based and will be acce
 <blockquote>
 <ul>
 <li>
-<em>Description:</em> A user requesting their password information to recover their account.</li>
+<em>Description:</em> 
+A user requesting their password information to recover their account.</li>
 <li>
-<em>Rationale:</em> In order for user to log-in to site</li>
+<em>Rationale:</em> 
+In order for user to log-in to site</li>
 <li>
 <em>Dependency:</em> FR3</li>
 </ul>
@@ -239,11 +247,11 @@ The project has one type of user. The project will be web-based and will be acce
 <ul>
 <li>
 <em> Description: </em>
-"The wait time between interacting with the User Interface and receiving a response needs to be no more than 5 seconds for any action."
+The wait time between interacting with the User Interface and receiving a response needs to be no more than 5 seconds for any action. Depending on the internet connection...
 </li>
 <li>
 <em>Rational: </em>
-"In order for a fluid and enjoyable user experience."
+In order for a fluid and enjoyable user experience.
 </li>
 </ul>
 </blockquote>
@@ -255,11 +263,11 @@ The project has one type of user. The project will be web-based and will be acce
 <ul>
 <li>
 <em> Description: </em>
-"..."
+All networking functions needs to take no longer than 5 seconds and time out if 5 seconds is reached.
 </li>
 <li>
 <em>Rational: </em>
-"..."
+In order to prevent infinite blocking of networking.
 </li>
 </ul>
 </blockquote>
@@ -271,11 +279,11 @@ The project has one type of user. The project will be web-based and will be acce
 <ul>
 <li>
 <em> Description: </em>
-"..."
+All networking functions needs to take no longer than 5 seconds and time out if 5 seconds is reached.
 </li>
 <li>
 <em>Rational: </em>
-"..."
+In order to prevent infinite blocking of networking.
 </li>
 </ul>
 </blockquote>
