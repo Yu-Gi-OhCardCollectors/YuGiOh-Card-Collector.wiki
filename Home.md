@@ -370,5 +370,5 @@ In order to prevent infinite blocking of networking.
 </h3>
 
 <p>
-"link to activity diagram as image."![](Yu-Gi-Oh Collector.jpeg)
+"link to activity diagram as image."!
 </p>
