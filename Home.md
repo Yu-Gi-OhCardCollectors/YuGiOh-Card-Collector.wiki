@@ -324,26 +324,26 @@ In order to prevent infinite blocking of networking.
 <tbody>
 <tr>
 <td> 1 </td>
-<td> back-end goal of week 1</td>
-<td> front-end of week 1 </td>
+<td> Images Printed out </td>
+<td> Structure of All Cards, Trunk, Decks, and Desired Cards </td>
 </tr>
 
 <tr>
 <td> 2 </td>
-<td> back-end goal of week 2 </td>
-<td> front-end of week 2 </td>
+<td> Login and Sign Up </td>
+<td> Login and Sign Up pages </td>
 </tr>
 
 <tr>
 <td> 3 </td>
-<td> back-end goal of week 3 </td>
-<td> front-end of week 3 </td>
+<td> Adding Cards to account (Trunk,Deck,Desired Cards) </td>
+<td> Showing different decks </td>
 </tr>
 
 <tr>
 <td> 4 </td>
-<td> back-end goal of week 4 </td>
-<td> front-end of week 4 </td>
+<td> Search Filter for cards </td>
+<td> Filtering options for all pages </td>
 </tr>
 </table>
 
