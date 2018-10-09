@@ -342,7 +342,7 @@ In order to prevent infinite blocking of networking.
 
 <tr>
 <td> 4 </td>
-<td> Search Filter for cards </td>
+<td> Adding Cards to account (Trunk,Deck,Desired Cards), and Search Filter for cards </td>
 <td> Filtering options for all pages </td>
 </tr>
 </table>
