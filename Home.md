@@ -370,6 +370,12 @@ In order to prevent infinite blocking of networking.
 
 [[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/Case%20Diagram.png]]
 
+<h3> 5.3 Wireframes <h3>
+
+[[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/Home_page.png]]
+[[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/Login_pop-up.png]]
+[[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/My_Decks.png]]
+
 <p>
 "link to activity diagram as image."!
 </p>
