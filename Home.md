@@ -56,7 +56,7 @@ Fall 2018: Yu-Gi-Oh! Card Collector Project
 <strong>2.1.1 The Client </strong>
 <br>
 
-The client is the user interactive interface. It is where the user will be able to view the cards that the user owns, make a deck of cards with the cards that the user owns, have the ability to select cards the user wishes to acquire, and view all other cards that have been released. (currently only with the original set of cards)
+The client is the user interactive interface. It is where the user will be able to view the cards that the user owns, make a deck of cards with the cards that the user owns, have the ability to select cards the user wishes to acquire, and view all other cards that have been released.
 </p>
 
 <p> 
