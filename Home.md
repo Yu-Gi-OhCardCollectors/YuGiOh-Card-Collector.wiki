@@ -134,7 +134,7 @@ The database will store all information necessary, storing account information, 
 </h3>
 
 <p>
-The project has one type of user. The project will be web-based and will be accessible from all devices. The reason for our choice for going with a web-based project is because we want to have as many users to be able to access it no matter the device they have, which means a wider audience for the project to collect data. (more information?)
+The project has two types of users. We have a registered user and a non-registered user. A registered user has access all features the website has to offer. The project will be web-based and will be accessible from all devices. The reason for our choice for going with a web-based project is because we want to have as many users to be able to access it no matter the device they have, which means a wider audience for the project to collect data. (more information?)
 </p>
 
 <h2>
@@ -377,6 +377,8 @@ In order to prevent infinite blocking of networking.
 [[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/Login_pop-up.png]]
 [[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/My_Decks.png]]
 
+<!--
 <p>
 "link to activity diagram as image."!
 </p>
+-->
