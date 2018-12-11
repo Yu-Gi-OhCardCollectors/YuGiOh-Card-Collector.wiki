@@ -360,6 +360,7 @@ In order to prevent infinite blocking of networking.
 </h3>
 
 [[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/Yu-Gi-Oh%20Collector%20-%20Use%20Case%202.0.png]]
+[[https://github.com/Yu-Gi-OhCardCollectors/Diagrams/blob/master/Yu-Gi-Oh%20Collector%20(1).png]]
 
 
 <h3>
