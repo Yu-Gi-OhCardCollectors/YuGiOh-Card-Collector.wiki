@@ -63,14 +63,14 @@ The client is the user interactive interface. It is where the user will be able 
 <strong>2.1.2 The Server</strong>
 <br>
 
-The components betweeen clients and the databaase are intermediary. The software will be responsible for processing all requests sent by the user... (can add more).
+The components between clients and the database are intermediary. The software will be responsible for processing all requests sent by the user. We are using Firebase for our server side hosting.
 </p>
 
 <p> 
 <strong>2.1.3 The Database</strong>
 <br>
 
-The database will store all information necessary, storing account information, card information, decks built by the user, and cards the user wants. The database will hold real-time information about the user's information, and (more as we learn about database).
+The database will store all information necessary, storing account information, card information, decks built by the user, and cards the user wants. The Firebase database takes care of all user information and user's cards. To store the cards we used a JSON file to store card information.
 </p>
 
 <p>Example of database of cards</p>
